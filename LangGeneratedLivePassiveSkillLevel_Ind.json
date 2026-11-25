@@ -658,6 +658,62 @@
         }
     },
     {
+        "id": "la-generated-live_passive_skill-card-00015-5-uniq-0120-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00015-5-uniq-0120-00.1-description",
+            "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Teknik Naik 23% untuk 3 Member [attribute=cute]Cute Type[/attribute]. "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00015-5-uniq-0120-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00015-5-uniq-0120-00.2-description",
+            "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Teknik Naik [highlight]30[/highlight]% untuk 3 Member [attribute=cute]Cute Type[/attribute]. "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00028-5-uniq-0121-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00028-5-uniq-0121-00.1-description",
+            "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Peluang Aktivasi Skill Naik 14% untuk 2 Member [attribute=cute]Cute Type[/attribute]. Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Sense Naik 13% untuk 2 Member [attribute=cute]Cute Type[/attribute]."
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00028-5-uniq-0121-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00028-5-uniq-0121-00.2-description",
+            "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Peluang Aktivasi Skill Naik [highlight]19[/highlight]% untuk 2 Member [attribute=cute]Cute Type[/attribute]. Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Sense Naik [highlight]17[/highlight]% untuk 2 Member [attribute=cute]Cute Type[/attribute]."
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-04003-5-uniq-0122-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-04003-5-uniq-0122-00.1-description",
+            "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Performa Naik 34% untuk 2 Member [attribute=cute]Cute Type[/attribute]. "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-04003-5-uniq-0122-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-04003-5-uniq-0122-00.2-description",
+            "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Performa Naik [highlight]45[/highlight]% untuk 2 Member [attribute=cute]Cute Type[/attribute]. "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-04013-5-uniq-0123-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-04013-5-uniq-0123-00.1-description",
+            "text": "Saat Minimal 3 member [attribute=pure]Pure Type[/attribute], Teknik Naik 34% untuk 2 Member [attribute=pure]Pure Type[/attribute]. "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-04013-5-uniq-0123-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-04013-5-uniq-0123-00.2-description",
+            "text": "Saat Minimal 3 member [attribute=pure]Pure Type[/attribute], Teknik Naik [highlight]45[/highlight]% untuk 2 Member [attribute=pure]Pure Type[/attribute]. "
+        }
+    },
+    {
         "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
         "data": {
             "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",

@@ -110,5 +110,47 @@
             "id": "la-park_fishing_bait-008-name",
             "text": "Rumput Laut"
         }
+    },
+    {
+        "id": "la-park_fishing_bait-009-description",
+        "data": {
+            "id": "la-park_fishing_bait-009-description",
+            "text": "Umpan untuk menangkap ikan tertentu"
+        }
+    },
+    {
+        "id": "la-park_fishing_bait-009-name",
+        "data": {
+            "id": "la-park_fishing_bait-009-name",
+            "text": "Jeruk"
+        }
+    },
+    {
+        "id": "la-park_fishing_bait-010-description",
+        "data": {
+            "id": "la-park_fishing_bait-010-description",
+            "text": "Umpan untuk menangkap ikan tertentu"
+        }
+    },
+    {
+        "id": "la-park_fishing_bait-010-name",
+        "data": {
+            "id": "la-park_fishing_bait-010-name",
+            "text": "Gummy"
+        }
+    },
+    {
+        "id": "la-park_fishing_bait-011-description",
+        "data": {
+            "id": "la-park_fishing_bait-011-description",
+            "text": "Umpan untuk menangkap ikan tertentu"
+        }
+    },
+    {
+        "id": "la-park_fishing_bait-011-name",
+        "data": {
+            "id": "la-park_fishing_bait-011-name",
+            "text": "Umpan Pasta Bintang"
+        }
     }
 ]
