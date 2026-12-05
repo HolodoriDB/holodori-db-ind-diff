@@ -742,6 +742,34 @@
         }
     },
     {
+        "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.1-description",
+            "text": "Selama 11 dtk, Skor Naik 50% setiap 32 dtk dengan Peluang Tinggi Lebih dari 2 member Gen 5 Skor Naik 105% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.2-description",
+            "text": "Selama 11 dtk, Skor Naik [highlight]65[/highlight]% setiap 32 dtk dengan Peluang Tinggi Lebih dari 2 member Gen 5 Skor Naik [highlight]125[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.1-description",
+            "text": "Selama 9 dtk, Skor Naik 95% setiap 28 dtk dengan Peluang Tinggi Lebih dari 2 member holoX Efek Score Support meningkat 10% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.2-description",
+            "text": "Selama 9 dtk, Skor Naik [highlight]110[/highlight]% setiap 28 dtk dengan Peluang Tinggi Lebih dari 2 member holoX Efek Score Support meningkat [highlight]15[/highlight]% "
+        }
+    },
+    {
         "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
         "data": {
             "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
