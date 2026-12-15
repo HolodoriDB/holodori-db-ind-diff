@@ -84,6 +84,13 @@
         }
     },
     {
+        "id": "la-character_story-chr-00012-002",
+        "data": {
+            "id": "la-character_story-chr-00012-002",
+            "text": "Pesta Natal Shuba Gemerlap☆"
+        }
+    },
+    {
         "id": "la-character_story-chr-00013-001",
         "data": {
             "id": "la-character_story-chr-00013-001",
@@ -235,6 +242,13 @@
         "data": {
             "id": "la-character_story-chr-00034-001",
             "text": "Entertainer Sepenuh Jiwa dan Raga!!!"
+        }
+    },
+    {
+        "id": "la-character_story-chr-00034-002",
+        "data": {
+            "id": "la-character_story-chr-00034-002",
+            "text": "Langkah Ragu Rubah Fennec di Kota"
         }
     },
     {
@@ -427,6 +441,13 @@
         }
     },
     {
+        "id": "la-character_story-chr-04012-002",
+        "data": {
+            "id": "la-character_story-chr-04012-002",
+            "text": "Malam Dansa Tikus Lincah"
+        }
+    },
+    {
         "id": "la-character_story-chr-04013-001",
         "data": {
             "id": "la-character_story-chr-04013-001",
@@ -487,6 +508,13 @@
         "data": {
             "id": "la-character_story-chr-06003-001",
             "text": "Jenius! Masakan Praktis Sang CEO Muda☆"
+        }
+    },
+    {
+        "id": "la-character_story-chr-06003-002",
+        "data": {
+            "id": "la-character_story-chr-06003-002",
+            "text": "Si Gadis Positif & Jalan Gemerlap"
         }
     },
     {

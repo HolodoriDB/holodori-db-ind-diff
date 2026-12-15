@@ -742,6 +742,62 @@
         }
     },
     {
+        "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.1-description",
+            "text": "Selama 11 dtk, Efek Score Support meningkat 110% Peluang Aktivasi Skill Naik 35%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.2-description",
+            "text": "Selama 11 dtk, Efek Score Support meningkat [highlight]130[/highlight]% Peluang Aktivasi Skill Naik [highlight]45[/highlight]%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.1-description",
+            "text": "Selama 14 dtk, Efek Score Support meningkat 95% "
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.2-description",
+            "text": "Selama 14 dtk, Efek Score Support meningkat [highlight]115[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.1-description",
+            "text": "Selama 12 dtk, Efek Score Support meningkat 60% saat Minimal 3 member [attribute=cute]Cute Type[/attribute] Efek Score Support meningkat 120%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.2-description",
+            "text": "Selama 12 dtk, Efek Score Support meningkat [highlight]70[/highlight]% saat Minimal 3 member [attribute=cute]Cute Type[/attribute] Efek Score Support meningkat [highlight]145[/highlight]%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.1-description",
+            "text": "Selama 10 dtk, Efek Score Support meningkat 70% saat Minimal 100 kombo, Efek Score Support meningkat 145%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.2-description",
+            "text": "Selama 10 dtk, Efek Score Support meningkat [highlight]85[/highlight]% saat Minimal 100 kombo, Efek Score Support meningkat [highlight]175[/highlight]%"
+        }
+    },
+    {
         "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",
         "data": {
             "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",

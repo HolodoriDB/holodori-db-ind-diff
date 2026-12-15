@@ -770,6 +770,62 @@
         }
     },
     {
+        "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.1-description",
+            "text": "Selama 10 dtk, Skor Naik 110% setiap 31 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=happy]Happy Type[/attribute] "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.2-description",
+            "text": "Selama 10 dtk, Skor Naik [highlight]130[/highlight]% setiap 31 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=happy]Happy Type[/attribute] "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.1-description",
+            "text": "Selama 6 dtk, Skor Naik 90% setiap 17 dtk dengan Peluang Sedang Lebih dari 2 member Gen 5 Efek Score Support meningkat 10% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.2-description",
+            "text": "Selama 6 dtk, Skor Naik [highlight]105[/highlight]% setiap 17 dtk dengan Peluang Sedang Lebih dari 2 member Gen 5 Efek Score Support meningkat [highlight]15[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.1-description",
+            "text": "Selama 9 dtk, Skor Naik 50% setiap 27 dtk dengan Peluang Tinggi Minimal 40 kombo, Skor Naik 105% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.2-description",
+            "text": "Selama 9 dtk, Skor Naik [highlight]60[/highlight]% setiap 27 dtk dengan Peluang Tinggi Minimal 40 kombo, Skor Naik [highlight]125[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.1-description",
+            "text": "Selama 8 dtk, Skor Naik 100% setiap 23 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=pure]Pure Type[/attribute] "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.2-description",
+            "text": "Selama 8 dtk, Skor Naik [highlight]120[/highlight]% setiap 23 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=pure]Pure Type[/attribute] "
+        }
+    },
+    {
         "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
         "data": {
             "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
