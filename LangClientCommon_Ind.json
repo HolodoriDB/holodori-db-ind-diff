@@ -2369,6 +2369,13 @@
         }
     },
     {
+        "client_id": 6995591854263,
+        "data": {
+            "clientId": "6995591854263",
+            "text": "Coba Lagi Otomatis"
+        }
+    },
+    {
         "client_id": 7000715943936,
         "data": {
             "clientId": "7000715943936",
@@ -2607,10 +2614,24 @@
         }
     },
     {
+        "client_id": 9199997921083,
+        "data": {
+            "clientId": "9199997921083",
+            "text": "Periksa Mode"
+        }
+    },
+    {
         "client_id": 9219098244144,
         "data": {
             "clientId": "9219098244144",
             "text": "Tetapkan"
+        }
+    },
+    {
+        "client_id": 9227907377297,
+        "data": {
+            "clientId": "9227907377297",
+            "text": "Bar"
         }
     },
     {
@@ -2726,6 +2747,13 @@
         }
     },
     {
+        "client_id": 9768486645945,
+        "data": {
+            "clientId": "9768486645945",
+            "text": "Selesai"
+        }
+    },
+    {
         "client_id": 9775731880611,
         "data": {
             "clientId": "9775731880611",
@@ -2751,6 +2779,13 @@
         "data": {
             "clientId": "10016650374028",
             "text": "Chapter{0}"
+        }
+    },
+    {
+        "client_id": 10114888838776,
+        "data": {
+            "clientId": "10114888838776",
+            "text": "Mode Trial"
         }
     },
     {
@@ -2894,6 +2929,13 @@
         }
     },
     {
+        "client_id": 11242476629075,
+        "data": {
+            "clientId": "11242476629075",
+            "text": "Pengaturan Room"
+        }
+    },
+    {
         "client_id": 11445323423744,
         "data": {
             "clientId": "11445323423744",
@@ -2912,6 +2954,13 @@
         "data": {
             "clientId": "11579360599085",
             "text": "Edit Lebar Jalur"
+        }
+    },
+    {
+        "client_id": 11670456500314,
+        "data": {
+            "clientId": "11670456500314",
+            "text": "Mode"
         }
     },
     {
@@ -2995,6 +3044,13 @@
         "data": {
             "clientId": "12831072668014",
             "text": "Tidak memiliki Member dengan Bonus Event"
+        }
+    },
+    {
+        "client_id": 12951976150112,
+        "data": {
+            "clientId": "12951976150112",
+            "text": "Pemain dengan sisa LIFE terbanyak menang.\nJika LIFE mencapai 0, maka pemain yang bertahan paling lama yang menang."
         }
     },
     {
@@ -3243,6 +3299,13 @@
         }
     },
     {
+        "client_id": 16156644784088,
+        "data": {
+            "clientId": "16156644784088",
+            "text": "Host"
+        }
+    },
+    {
         "client_id": 16261755953152,
         "data": {
             "clientId": "16261755953152",
@@ -3299,6 +3362,13 @@
         }
     },
     {
+        "client_id": 16960408611537,
+        "data": {
+            "clientId": "16960408611537",
+            "text": "Konvergen Tengah"
+        }
+    },
+    {
         "client_id": 17077134778368,
         "data": {
             "clientId": "17077134778368",
@@ -3348,6 +3418,13 @@
         }
     },
     {
+        "client_id": 17672583377922,
+        "data": {
+            "clientId": "17672583377922",
+            "text": "Lewati animasi ketika Coba Lagi"
+        }
+    },
+    {
         "client_id": 17813146704003,
         "data": {
             "clientId": "17813146704003",
@@ -3359,6 +3436,13 @@
         "data": {
             "clientId": "18097288690131",
             "text": "Lanjut"
+        }
+    },
+    {
+        "client_id": 18207263724458,
+        "data": {
+            "clientId": "18207263724458",
+            "text": "Technical"
         }
     },
     {
@@ -3432,10 +3516,38 @@
         }
     },
     {
+        "client_id": 19238577613035,
+        "data": {
+            "clientId": "19238577613035",
+            "text": "{0}"
+        }
+    },
+    {
+        "client_id": 19359328511289,
+        "data": {
+            "clientId": "19359328511289",
+            "text": "Tukar Board Holomem"
+        }
+    },
+    {
         "client_id": 19626873775367,
         "data": {
             "clientId": "19626873775367",
             "text": "Silakan atur holomem"
+        }
+    },
+    {
+        "client_id": 19772850780997,
+        "data": {
+            "clientId": "19772850780997",
+            "text": "Tampilan Informasi Pemain"
+        }
+    },
+    {
+        "client_id": 19781999574319,
+        "data": {
+            "clientId": "19781999574319",
+            "text": "Mode telah diubah"
         }
     },
     {
@@ -3527,6 +3639,13 @@
         "data": {
             "clientId": "21758261805400",
             "text": "Pengaturan Suara"
+        }
+    },
+    {
+        "client_id": 21878740191346,
+        "data": {
+            "clientId": "21878740191346",
+            "text": "Live"
         }
     },
     {
@@ -3669,6 +3788,13 @@
         }
     },
     {
+        "client_id": 24958243086214,
+        "data": {
+            "clientId": "24958243086214",
+            "text": "PERFECT atau kurang"
+        }
+    },
+    {
         "client_id": 25095025823376,
         "data": {
             "clientId": "25095025823376",
@@ -3711,6 +3837,13 @@
         }
     },
     {
+        "client_id": 25993407181749,
+        "data": {
+            "clientId": "25993407181749",
+            "text": "Pemain dengan tingkat akurasi tertinggi menang!\nKompetisi adu ketepatan hingga level PERFECT"
+        }
+    },
+    {
         "client_id": 26087647828478,
         "data": {
             "clientId": "26087647828478",
@@ -3732,6 +3865,13 @@
         }
     },
     {
+        "client_id": 26560203925453,
+        "data": {
+            "clientId": "26560203925453",
+            "text": "Putih"
+        }
+    },
+    {
         "client_id": 26706139204939,
         "data": {
             "clientId": "26706139204939",
@@ -3743,6 +3883,13 @@
         "data": {
             "clientId": "26786187471679",
             "text": "Saat ini pun masih terus terjadi"
+        }
+    },
+    {
+        "client_id": 27395604203325,
+        "data": {
+            "clientId": "27395604203325",
+            "text": "Lagu telah dipilih!"
         }
     },
     {
@@ -3823,6 +3970,13 @@
         }
     },
     {
+        "client_id": 28985187407006,
+        "data": {
+            "clientId": "28985187407006",
+            "text": "Layer Dasar (Default)"
+        }
+    },
+    {
         "client_id": 29109149014419,
         "data": {
             "clientId": "29109149014419",
@@ -3886,6 +4040,20 @@
         }
     },
     {
+        "client_id": 29675747268783,
+        "data": {
+            "clientId": "29675747268783",
+            "text": "Waktu Selesai {0}"
+        }
+    },
+    {
+        "client_id": 29760025863424,
+        "data": {
+            "clientId": "29760025863424",
+            "text": "Memperbarui"
+        }
+    },
+    {
         "client_id": 30152617572369,
         "data": {
             "clientId": "30152617572369",
@@ -3904,6 +4072,13 @@
         "data": {
             "clientId": "30366572929406",
             "text": "Skor Terbaik"
+        }
+    },
+    {
+        "client_id": 30406987696856,
+        "data": {
+            "clientId": "30406987696856",
+            "text": "Sedang memuat..."
         }
     },
     {
@@ -3997,6 +4172,13 @@
         }
     },
     {
+        "client_id": 32649247987875,
+        "data": {
+            "clientId": "32649247987875",
+            "text": "Color"
+        }
+    },
+    {
         "client_id": 32682479935488,
         "data": {
             "clientId": "32682479935488",
@@ -4071,6 +4253,13 @@
         "data": {
             "clientId": "34588583227975",
             "text": "Nama Pemain"
+        }
+    },
+    {
+        "client_id": 34992970959046,
+        "data": {
+            "clientId": "34992970959046",
+            "text": "Semua"
         }
     },
     {
@@ -4326,6 +4515,13 @@
         }
     },
     {
+        "client_id": 38420690915758,
+        "data": {
+            "clientId": "38420690915758",
+            "text": "Pengaturan User"
+        }
+    },
+    {
         "client_id": 38421319245824,
         "data": {
             "clientId": "38421319245824",
@@ -4438,6 +4634,13 @@
         }
     },
     {
+        "client_id": 39894293149433,
+        "data": {
+            "clientId": "39894293149433",
+            "text": "CASUAL TECHNICAL SCORE"
+        }
+    },
+    {
         "client_id": 40137923184462,
         "data": {
             "clientId": "40137923184462",
@@ -4449,6 +4652,13 @@
         "data": {
             "clientId": "40258732285952",
             "text": "MAX"
+        }
+    },
+    {
+        "client_id": 40401251106530,
+        "data": {
+            "clientId": "40401251106530",
+            "text": "Masukan Komentar"
         }
     },
     {
@@ -4512,6 +4722,13 @@
         "data": {
             "clientId": "41143440703658",
             "text": "DRAW"
+        }
+    },
+    {
+        "client_id": 41172884789242,
+        "data": {
+            "clientId": "41172884789242",
+            "text": "Survival"
         }
     },
     {
@@ -4595,7 +4812,7 @@
         "client_id": 42339233860800,
         "data": {
             "clientId": "42339233860800",
-            "text": "Sisa baterai tinggal <color=#FF3B3B>{0}%</color>"
+            "text": "Baterai Lemah"
         }
     },
     {
@@ -4673,6 +4890,13 @@
         "data": {
             "clientId": "43366228056554",
             "text": "3 Teratas Rate Skor Holomem"
+        }
+    },
+    {
+        "client_id": 43385962097271,
+        "data": {
+            "clientId": "43385962097271",
+            "text": "Semua"
         }
     },
     {
@@ -5151,6 +5375,13 @@
         }
     },
     {
+        "client_id": 49947406980451,
+        "data": {
+            "clientId": "49947406980451",
+            "text": "Mode Partitur telah diubah"
+        }
+    },
+    {
         "client_id": 50541302871452,
         "data": {
             "clientId": "50541302871452",
@@ -5382,6 +5613,13 @@
         }
     },
     {
+        "client_id": 55069451344274,
+        "data": {
+            "clientId": "55069451344274",
+            "text": "Dipilih"
+        }
+    },
+    {
         "client_id": 55083451363575,
         "data": {
             "clientId": "55083451363575",
@@ -5547,6 +5785,13 @@
         "data": {
             "clientId": "58840207843328",
             "text": "Pilih"
+        }
+    },
+    {
+        "client_id": 58940457660359,
+        "data": {
+            "clientId": "58940457660359",
+            "text": "Great"
         }
     },
     {
@@ -5764,6 +6009,13 @@
         "data": {
             "clientId": "61831555453580",
             "text": "Akan berpindah ke Room Multiplayer setelah anggota bergabung."
+        }
+    },
+    {
+        "client_id": 61988506886917,
+        "data": {
+            "clientId": "61988506886917",
+            "text": "Partitur yang sudah dipublikasikan tidak bisa diedit"
         }
     },
     {
@@ -6012,6 +6264,13 @@
         }
     },
     {
+        "client_id": 65819586873647,
+        "data": {
+            "clientId": "65819586873647",
+            "text": "?"
+        }
+    },
+    {
         "client_id": 65927871720978,
         "data": {
             "clientId": "65927871720978",
@@ -6149,6 +6408,13 @@
         "data": {
             "clientId": "67967285092700",
             "text": "Batalkan"
+        }
+    },
+    {
+        "client_id": 68196342535917,
+        "data": {
+            "clientId": "68196342535917",
+            "text": "Pemain dengan tingkat akurasi tertinggi menang!\nKompetisi untuk melihat siapa yang bisa mendapatkan tingkat akurasi tertinggi hingga PERFECT+."
         }
     },
     {
@@ -6410,6 +6676,27 @@
         }
     },
     {
+        "client_id": 71638246705370,
+        "data": {
+            "clientId": "71638246705370",
+            "text": "EXTRA STAGE"
+        }
+    },
+    {
+        "client_id": 71774563378429,
+        "data": {
+            "clientId": "71774563378429",
+            "text": "Dari Lagu"
+        }
+    },
+    {
+        "client_id": 71850393822230,
+        "data": {
+            "clientId": "71850393822230",
+            "text": "Tampilan Detail FAST/SLOW"
+        }
+    },
+    {
         "client_id": 71853605310483,
         "data": {
             "clientId": "71853605310483",
@@ -6421,6 +6708,13 @@
         "data": {
             "clientId": "72043866727339",
             "text": "<alpha=#A6>Hingga <alpha=#FF>{0}"
+        }
+    },
+    {
+        "client_id": 72059205279371,
+        "data": {
+            "clientId": "72059205279371",
+            "text": "Lagu yang akan dimainkan sudah ditentukan"
         }
     },
     {
@@ -6571,6 +6865,13 @@
         }
     },
     {
+        "client_id": 76170169391014,
+        "data": {
+            "clientId": "76170169391014",
+            "text": "OFF"
+        }
+    },
+    {
         "client_id": 76276142347264,
         "data": {
             "clientId": "76276142347264",
@@ -6701,6 +7002,20 @@
         "data": {
             "clientId": "78518343260188",
             "text": "Pekerjaan Selesai"
+        }
+    },
+    {
+        "client_id": 78542865044465,
+        "data": {
+            "clientId": "78542865044465",
+            "text": "Pengaturan Tampilan Status Koneksi"
+        }
+    },
+    {
+        "client_id": 78690035099061,
+        "data": {
+            "clientId": "78690035099061",
+            "text": "Not Damage"
         }
     },
     {
@@ -6851,6 +7166,13 @@
         }
     },
     {
+        "client_id": 80861952854860,
+        "data": {
+            "clientId": "80861952854860",
+            "text": "Keluar dari Mode Latihan?"
+        }
+    },
+    {
         "client_id": 81079597858151,
         "data": {
             "clientId": "81079597858151",
@@ -6921,6 +7243,13 @@
         }
     },
     {
+        "client_id": 82234554464525,
+        "data": {
+            "clientId": "82234554464525",
+            "text": "Selesai"
+        }
+    },
+    {
         "client_id": 82477563863040,
         "data": {
             "clientId": "82477563863040",
@@ -6939,6 +7268,20 @@
         "data": {
             "clientId": "82498173694455",
             "text": "Thumbnail telah Dihapus"
+        }
+    },
+    {
+        "client_id": 82503461697392,
+        "data": {
+            "clientId": "82503461697392",
+            "text": "Ubah Komentar"
+        }
+    },
+    {
+        "client_id": 82637555046662,
+        "data": {
+            "clientId": "82637555046662",
+            "text": "Leader"
         }
     },
     {
@@ -7033,6 +7376,13 @@
         }
     },
     {
+        "client_id": 84430680448925,
+        "data": {
+            "clientId": "84430680448925",
+            "text": "Random"
+        }
+    },
+    {
         "client_id": 84485149763790,
         "data": {
             "clientId": "84485149763790",
@@ -7044,6 +7394,13 @@
         "data": {
             "clientId": "84660492733820",
             "text": "Selamatkan!"
+        }
+    },
+    {
+        "client_id": 84735590203175,
+        "data": {
+            "clientId": "84735590203175",
+            "text": "Ini adalah versi trial, tidak ada hadiah"
         }
     },
     {
@@ -7173,6 +7530,27 @@
         }
     },
     {
+        "client_id": 87870506339795,
+        "data": {
+            "clientId": "87870506339795",
+            "text": "1s"
+        }
+    },
+    {
+        "client_id": 88151636330589,
+        "data": {
+            "clientId": "88151636330589",
+            "text": "Pengaturan User"
+        }
+    },
+    {
+        "client_id": 88325256154061,
+        "data": {
+            "clientId": "88325256154061",
+            "text": "Penempatan"
+        }
+    },
+    {
         "client_id": 88553072579496,
         "data": {
             "clientId": "88553072579496",
@@ -7184,6 +7562,13 @@
         "data": {
             "clientId": "88634430503054",
             "text": "Jalur"
+        }
+    },
+    {
+        "client_id": 89305128459097,
+        "data": {
+            "clientId": "89305128459097",
+            "text": "Partitur Musik Resmi"
         }
     },
     {
@@ -7229,6 +7614,13 @@
         }
     },
     {
+        "client_id": 90694266048776,
+        "data": {
+            "clientId": "90694266048776",
+            "text": "{0} adalah versi trial\\nHadiah tidak bisa diterima di versi trial"
+        }
+    },
+    {
         "client_id": 90709488021174,
         "data": {
             "clientId": "90709488021174",
@@ -7247,6 +7639,13 @@
         "data": {
             "clientId": "90889181773740",
             "text": "Lanjutkan Misi Utama"
+        }
+    },
+    {
+        "client_id": 91000654131959,
+        "data": {
+            "clientId": "91000654131959",
+            "text": "Skor Lagu Tantangan Event Meningkat {0}%"
         }
     },
     {
@@ -7348,6 +7747,13 @@
         }
     },
     {
+        "client_id": 93127471292663,
+        "data": {
+            "clientId": "93127471292663",
+            "text": "Tampilkan pemain lain saat Live"
+        }
+    },
+    {
         "client_id": 93526182618577,
         "data": {
             "clientId": "93526182618577",
@@ -7424,6 +7830,13 @@
         }
     },
     {
+        "client_id": 94353691833371,
+        "data": {
+            "clientId": "94353691833371",
+            "text": "Pengaturan Room"
+        }
+    },
+    {
         "client_id": 94377478960752,
         "data": {
             "clientId": "94377478960752",
@@ -7484,6 +7897,13 @@
         "data": {
             "clientId": "95562304348160",
             "text": "Performa anggota \"{0}\""
+        }
+    },
+    {
+        "client_id": 96117657835453,
+        "data": {
+            "clientId": "96117657835453",
+            "text": "Tekan dan tahan"
         }
     },
     {
@@ -7550,6 +7970,13 @@
         }
     },
     {
+        "client_id": 97080906030965,
+        "data": {
+            "clientId": "97080906030965",
+            "text": "Karena dimainkan secara AUTO, tampilan hasil tidak bisa ditampilkan"
+        }
+    },
+    {
         "client_id": 97133390636399,
         "data": {
             "clientId": "97133390636399",
@@ -7568,6 +7995,13 @@
         "data": {
             "clientId": "97427465917734",
             "text": "ID Pemain"
+        }
+    },
+    {
+        "client_id": 97501534472380,
+        "data": {
+            "clientId": "97501534472380",
+            "text": "Layer belakang"
         }
     },
     {
@@ -7613,6 +8047,13 @@
         }
     },
     {
+        "client_id": 98157801030883,
+        "data": {
+            "clientId": "98157801030883",
+            "text": "Member"
+        }
+    },
+    {
         "client_id": 98230347325440,
         "data": {
             "clientId": "98230347325440",
@@ -7624,6 +8065,13 @@
         "data": {
             "clientId": "98291295396749",
             "text": "Total jumlah menang"
+        }
+    },
+    {
+        "client_id": 98309416693504,
+        "data": {
+            "clientId": "98309416693504",
+            "text": "Host sedang memilih..."
         }
     },
     {
@@ -7652,6 +8100,13 @@
         "data": {
             "clientId": "98654268837929",
             "text": "Gelar akan dibagikan setiap minggu berdasarkan peringkat pencapaian. Gelar tersebut berlaku hingga pembaruan berikutnya."
+        }
+    },
+    {
+        "client_id": 98707362594751,
+        "data": {
+            "clientId": "98707362594751",
+            "text": "GO!"
         }
     },
     {
@@ -7837,10 +8292,24 @@
         }
     },
     {
+        "client_id": 100276121954290,
+        "data": {
+            "clientId": "100276121954290",
+            "text": "Mode Latihan"
+        }
+    },
+    {
         "client_id": 100706343149568,
         "data": {
             "clientId": "100706343149568",
             "text": "Tidak ada member yang dipilih."
+        }
+    },
+    {
+        "client_id": 101004192707931,
+        "data": {
+            "clientId": "101004192707931",
+            "text": "Kembali ke Flag awal"
         }
     },
     {
@@ -7893,6 +8362,13 @@
         }
     },
     {
+        "client_id": 102077023241144,
+        "data": {
+            "clientId": "102077023241144",
+            "text": "Latihan"
+        }
+    },
+    {
         "client_id": 102105613885440,
         "data": {
             "clientId": "102105613885440",
@@ -7935,6 +8411,13 @@
         }
     },
     {
+        "client_id": 103169433903076,
+        "data": {
+            "clientId": "103169433903076",
+            "text": "BATTLE SCORE"
+        }
+    },
+    {
         "client_id": 103189976460927,
         "data": {
             "clientId": "103189976460927",
@@ -7946,6 +8429,13 @@
         "data": {
             "clientId": "103245813893177",
             "text": "Tutup"
+        }
+    },
+    {
+        "client_id": 103488133981422,
+        "data": {
+            "clientId": "103488133981422",
+            "text": "Tidak ada Node yang terbuka"
         }
     },
     {
@@ -8096,6 +8586,13 @@
         }
     },
     {
+        "client_id": 106088475778480,
+        "data": {
+            "clientId": "106088475778480",
+            "text": "Pemilihan Lagu"
+        }
+    },
+    {
         "client_id": 106375436182024,
         "data": {
             "clientId": "106375436182024",
@@ -8229,6 +8726,13 @@
         }
     },
     {
+        "client_id": 108659418982584,
+        "data": {
+            "clientId": "108659418982584",
+            "text": "Terbuka setelah menyelesaikan semua Normal Stage"
+        }
+    },
+    {
         "client_id": 108788449468416,
         "data": {
             "clientId": "108788449468416",
@@ -8240,6 +8744,13 @@
         "data": {
             "clientId": "108921637702644",
             "text": "Stage yang Sudah Diselesaikan"
+        }
+    },
+    {
+        "client_id": 108951562027646,
+        "data": {
+            "clientId": "108951562027646",
+            "text": "OFF"
         }
     },
     {
@@ -8404,6 +8915,13 @@
         }
     },
     {
+        "client_id": 112030697285518,
+        "data": {
+            "clientId": "112030697285518",
+            "text": "Raih kemenangan dengan MISS seminimal mungkin"
+        }
+    },
+    {
         "client_id": 112077237337464,
         "data": {
             "clientId": "112077237337464",
@@ -8488,6 +9006,13 @@
         }
     },
     {
+        "client_id": 113145111441130,
+        "data": {
+            "clientId": "113145111441130",
+            "text": "Random"
+        }
+    },
+    {
         "client_id": 113153417482205,
         "data": {
             "clientId": "113153417482205",
@@ -8516,6 +9041,13 @@
         }
     },
     {
+        "client_id": 113830951071624,
+        "data": {
+            "clientId": "113830951071624",
+            "text": "Pencapaian Technical di bawah rekor terbaik, permainan diulang otomatis."
+        }
+    },
+    {
         "client_id": 114033147305774,
         "data": {
             "clientId": "114033147305774",
@@ -8527,6 +9059,13 @@
         "data": {
             "clientId": "114519024433848",
             "text": "Auto Save"
+        }
+    },
+    {
+        "client_id": 114587314771488,
+        "data": {
+            "clientId": "114587314771488",
+            "text": "Memainkan game ritme dengan lainnya"
         }
     },
     {
@@ -8565,6 +9104,13 @@
         }
     },
     {
+        "client_id": 115219507062166,
+        "data": {
+            "clientId": "115219507062166",
+            "text": "ON"
+        }
+    },
+    {
         "client_id": 115360050379988,
         "data": {
             "clientId": "115360050379988",
@@ -8590,6 +9136,13 @@
         "data": {
             "clientId": "115592316850676",
             "text": "Chapter yang belum dimulai."
+        }
+    },
+    {
+        "client_id": 115912585505085,
+        "data": {
+            "clientId": "115912585505085",
+            "text": "Variety Battle"
         }
     },
     {
@@ -8656,10 +9209,24 @@
         }
     },
     {
+        "client_id": 117345441166061,
+        "data": {
+            "clientId": "117345441166061",
+            "text": "Mulai"
+        }
+    },
+    {
         "client_id": 117402042571226,
         "data": {
             "clientId": "117402042571226",
             "text": "Pemulihan Minigame Boost"
+        }
+    },
+    {
+        "client_id": 117515502089251,
+        "data": {
+            "clientId": "117515502089251",
+            "text": "Ingin memulai mode latihan?"
         }
     },
     {
@@ -8670,10 +9237,31 @@
         }
     },
     {
+        "client_id": 117572914910701,
+        "data": {
+            "clientId": "117572914910701",
+            "text": "Karena penilaian GREAT ke bawah telah diberikan, coba lagi secara otomatis dimulai."
+        }
+    },
+    {
+        "client_id": 117601021709254,
+        "data": {
+            "clientId": "117601021709254",
+            "text": "Login menggunakan ID Tertaut tidak dapat diproses\\nkarena kesalahan pengisian kata sandi telah melampaui batas yang ditentukan.\\n\\nSilakan ajukan pertanyaan melalui tombol di bawah ini."
+        }
+    },
+    {
         "client_id": 117619338862592,
         "data": {
             "clientId": "117619338862592",
             "text": "Skor"
+        }
+    },
+    {
+        "client_id": 117712053203604,
+        "data": {
+            "clientId": "117712053203604",
+            "text": "Selalu"
         }
     },
     {
@@ -8761,6 +9349,13 @@
         }
     },
     {
+        "client_id": 119513058344891,
+        "data": {
+            "clientId": "119513058344891",
+            "text": "Not Dekorasi"
+        }
+    },
+    {
         "client_id": 119854367263277,
         "data": {
             "clientId": "119854367263277",
@@ -8800,6 +9395,13 @@
         "data": {
             "clientId": "120336570022113",
             "text": "Ganti Tampilan"
+        }
+    },
+    {
+        "client_id": 120344576619514,
+        "data": {
+            "clientId": "120344576619514",
+            "text": "Coba Lagi Otomatis dinonaktifkan untuk Live ini"
         }
     },
     {
@@ -8964,6 +9566,13 @@
         }
     },
     {
+        "client_id": 123796436563039,
+        "data": {
+            "clientId": "123796436563039",
+            "text": "±{0}"
+        }
+    },
+    {
         "client_id": 123801771485454,
         "data": {
             "clientId": "123801771485454",
@@ -9034,6 +9643,13 @@
         }
     },
     {
+        "client_id": 125212361196912,
+        "data": {
+            "clientId": "125212361196912",
+            "text": "Pemain dengan MISS paling sedikit menang.\nHanya penilaian MISS yang dihitung."
+        }
+    },
+    {
         "client_id": 125270632311689,
         "data": {
             "clientId": "125270632311689",
@@ -9045,6 +9661,13 @@
         "data": {
             "clientId": "125434725097472",
             "text": "Pilihan Otomatis {0}"
+        }
+    },
+    {
+        "client_id": 125487189188859,
+        "data": {
+            "clientId": "125487189188859",
+            "text": "Perbarui informasi Notasi ini?"
         }
     },
     {
@@ -9163,6 +9786,13 @@
         "data": {
             "clientId": "127934770797299",
             "text": "-"
+        }
+    },
+    {
+        "client_id": 128084734199749,
+        "data": {
+            "clientId": "128084734199749",
+            "text": "Tampilan PERFECT+"
         }
     },
     {
@@ -9411,6 +10041,13 @@
         }
     },
     {
+        "client_id": 130725211839367,
+        "data": {
+            "clientId": "130725211839367",
+            "text": "Mode Partitur"
+        }
+    },
+    {
         "client_id": 131176101072530,
         "data": {
             "clientId": "131176101072530",
@@ -9422,6 +10059,13 @@
         "data": {
             "clientId": "131294453451120",
             "text": "Durasi Bertahan"
+        }
+    },
+    {
+        "client_id": 131319094458144,
+        "data": {
+            "clientId": "131319094458144",
+            "text": "Komentar"
         }
     },
     {
@@ -9495,6 +10139,13 @@
         }
     },
     {
+        "client_id": 132481173101661,
+        "data": {
+            "clientId": "132481173101661",
+            "text": "OFF"
+        }
+    },
+    {
         "client_id": 132588537128607,
         "data": {
             "clientId": "132588537128607",
@@ -9506,6 +10157,13 @@
         "data": {
             "clientId": "132854078882640",
             "text": "Skor Naik {0}%"
+        }
+    },
+    {
+        "client_id": 132926444470326,
+        "data": {
+            "clientId": "132926444470326",
+            "text": "Jalur Skill SP"
         }
     },
     {
@@ -9565,6 +10223,13 @@
         }
     },
     {
+        "client_id": 134339630971551,
+        "data": {
+            "clientId": "134339630971551",
+            "text": "Casual Technical"
+        }
+    },
+    {
         "client_id": 134459146836631,
         "data": {
             "clientId": "134459146836631",
@@ -9614,6 +10279,13 @@
         }
     },
     {
+        "client_id": 134960679755822,
+        "data": {
+            "clientId": "134960679755822",
+            "text": "Sedang mengundi..."
+        }
+    },
+    {
         "client_id": 134992257568524,
         "data": {
             "clientId": "134992257568524",
@@ -9625,6 +10297,13 @@
         "data": {
             "clientId": "135020224639875",
             "text": "※Jika tim terdiri dari beberapa anggota, efek bonus hanya berlaku untuk satu anggota."
+        }
+    },
+    {
+        "client_id": 135040103642089,
+        "data": {
+            "clientId": "135040103642089",
+            "text": "Menghapus"
         }
     },
     {
@@ -9824,6 +10503,13 @@
         }
     },
     {
+        "client_id": 137156829852432,
+        "data": {
+            "clientId": "137156829852432",
+            "text": "Pengaturan Mode"
+        }
+    },
+    {
         "client_id": 137220608965634,
         "data": {
             "clientId": "137220608965634",
@@ -9856,6 +10542,13 @@
         "data": {
             "clientId": "137671483481549",
             "text": "Friend Privew"
+        }
+    },
+    {
+        "client_id": 137879362316400,
+        "data": {
+            "clientId": "137879362316400",
+            "text": "ON"
         }
     },
     {
@@ -9912,6 +10605,13 @@
         "data": {
             "clientId": "138656132069497",
             "text": "Dengan membeli lisensi ini, saya mengerti bahwa saya membeli lisensi untuk konten digital seperti yang tertera pada syarat dan ketentuan lisensi ini. Saya menyetujui bahwa konten digital akan diunduh sesegera mungkin setelah pembilan dan saya memahami bahwa hak saya untuk membatalkan akan berakhir stelah pengunduhan dimulai."
+        }
+    },
+    {
+        "client_id": 138772508334761,
+        "data": {
+            "clientId": "138772508334761",
+            "text": "Silakan tekan tombol play untuk mulai"
         }
     },
     {
@@ -10076,6 +10776,13 @@
         }
     },
     {
+        "client_id": 140496435270591,
+        "data": {
+            "clientId": "140496435270591",
+            "text": "Pengaturan Lainnya"
+        }
+    },
+    {
         "client_id": 140638702932876,
         "data": {
             "clientId": "140638702932876",
@@ -10101,6 +10808,13 @@
         "data": {
             "clientId": "140883373011756",
             "text": "Umpan"
+        }
+    },
+    {
+        "client_id": 140963589880400,
+        "data": {
+            "clientId": "140963589880400",
+            "text": "Continue"
         }
     },
     {
@@ -10157,6 +10871,13 @@
         "data": {
             "clientId": "142089776552336",
             "text": "Lewati"
+        }
+    },
+    {
+        "client_id": 142105428191078,
+        "data": {
+            "clientId": "142105428191078",
+            "text": "Urutan holomem"
         }
     },
     {
@@ -10251,6 +10972,13 @@
         }
     },
     {
+        "client_id": 143788985559404,
+        "data": {
+            "clientId": "143788985559404",
+            "text": "Life 0"
+        }
+    },
+    {
         "client_id": 144177449880077,
         "data": {
             "clientId": "144177449880077",
@@ -10269,6 +10997,13 @@
         "data": {
             "clientId": "144534005657350",
             "text": "Ranking: Untuk Mobile saja."
+        }
+    },
+    {
+        "client_id": 145622932548740,
+        "data": {
+            "clientId": "145622932548740",
+            "text": "GREAT atau kurang"
         }
     },
     {
@@ -10474,6 +11209,13 @@
         }
     },
     {
+        "client_id": 149336019264877,
+        "data": {
+            "clientId": "149336019264877",
+            "text": "Bertahan selama mungkin dengan menyisakan LIFE"
+        }
+    },
+    {
         "client_id": 149512187132494,
         "data": {
             "clientId": "149512187132494",
@@ -10593,10 +11335,24 @@
         }
     },
     {
+        "client_id": 151508722521217,
+        "data": {
+            "clientId": "151508722521217",
+            "text": "Dipilih oleh Host"
+        }
+    },
+    {
         "client_id": 151621370103223,
         "data": {
             "clientId": "151621370103223",
             "text": "Giliran Pemain"
+        }
+    },
+    {
+        "client_id": 152308351336315,
+        "data": {
+            "clientId": "152308351336315",
+            "text": "Mini-game yang belum dirilis juga hadir untuk Mode Trial!"
         }
     },
     {
@@ -10649,6 +11405,13 @@
         }
     },
     {
+        "client_id": 153351511679343,
+        "data": {
+            "clientId": "153351511679343",
+            "text": "Pemilihan Lagu"
+        }
+    },
+    {
         "client_id": 153388027186849,
         "data": {
             "clientId": "153388027186849",
@@ -10681,6 +11444,13 @@
         "data": {
             "clientId": "153809459990281",
             "text": "Transfer dari perangkat lain."
+        }
+    },
+    {
+        "client_id": 153832083789339,
+        "data": {
+            "clientId": "153832083789339",
+            "text": "Kondisi Coba Lagi"
         }
     },
     {
@@ -10830,6 +11600,13 @@
         }
     },
     {
+        "client_id": 155969080885588,
+        "data": {
+            "clientId": "155969080885588",
+            "text": "Kanan atas"
+        }
+    },
+    {
         "client_id": 155989151875582,
         "data": {
             "clientId": "155989151875582",
@@ -10855,6 +11632,13 @@
         "data": {
             "clientId": "156325844771585",
             "text": "Tips Pelatihan"
+        }
+    },
+    {
+        "client_id": 156342433334199,
+        "data": {
+            "clientId": "156342433334199",
+            "text": "Kurang dari Pencapaian Technical yang ditentukan"
         }
     },
     {
@@ -10890,6 +11674,13 @@
         "data": {
             "clientId": "157349320957352",
             "text": "Tidak ada event yang tersedia."
+        }
+    },
+    {
+        "client_id": 157375310218802,
+        "data": {
+            "clientId": "157375310218802",
+            "text": "Pilih Mode"
         }
     },
     {
@@ -10946,6 +11737,13 @@
         "data": {
             "clientId": "158387025029143",
             "text": "Preset Kustom telah didaftarkan."
+        }
+    },
+    {
+        "client_id": 158419275522968,
+        "data": {
+            "clientId": "158419275522968",
+            "text": "Tetapkan"
         }
     },
     {
@@ -11012,6 +11810,20 @@
         }
     },
     {
+        "client_id": 159402742816966,
+        "data": {
+            "clientId": "159402742816966",
+            "text": "GOOD atau kurang"
+        }
+    },
+    {
+        "client_id": 159452798435257,
+        "data": {
+            "clientId": "159452798435257",
+            "text": "Tampilan Tingkat Kesulitan"
+        }
+    },
+    {
         "client_id": 159468320072058,
         "data": {
             "clientId": "159468320072058",
@@ -11040,6 +11852,13 @@
         }
     },
     {
+        "client_id": 160432057274855,
+        "data": {
+            "clientId": "160432057274855",
+            "text": "Kembali ke awal"
+        }
+    },
+    {
         "client_id": 160894170656063,
         "data": {
             "clientId": "160894170656063",
@@ -11061,6 +11880,13 @@
         }
     },
     {
+        "client_id": 161035470688210,
+        "data": {
+            "clientId": "161035470688210",
+            "text": "Mode Trial"
+        }
+    },
+    {
         "client_id": 161146040694102,
         "data": {
             "clientId": "161146040694102",
@@ -11072,6 +11898,20 @@
         "data": {
             "clientId": "161303449705437",
             "text": "Multi Room"
+        }
+    },
+    {
+        "client_id": 161470269851773,
+        "data": {
+            "clientId": "161470269851773",
+            "text": "Kurang dari rekor pribadi Pencapaian Technical"
+        }
+    },
+    {
+        "client_id": 161614277773940,
+        "data": {
+            "clientId": "161614277773940",
+            "text": "Mana yang akan dipilih?"
         }
     },
     {
@@ -11159,6 +11999,13 @@
         }
     },
     {
+        "client_id": 163265867408123,
+        "data": {
+            "clientId": "163265867408123",
+            "text": "Tampilan Peringkat"
+        }
+    },
+    {
         "client_id": 163370928103424,
         "data": {
             "clientId": "163370928103424",
@@ -11201,6 +12048,13 @@
         }
     },
     {
+        "client_id": 163778413626023,
+        "data": {
+            "clientId": "163778413626023",
+            "text": "Boost Keseluruhan"
+        }
+    },
+    {
         "client_id": 163827912454186,
         "data": {
             "clientId": "163827912454186",
@@ -11219,6 +12073,13 @@
         "data": {
             "clientId": "164035428014289",
             "text": "Tidak dapat dipulihkan karena Live Boost Drink telah habis"
+        }
+    },
+    {
+        "client_id": 164064543277201,
+        "data": {
+            "clientId": "164064543277201",
+            "text": "Host sedang memilih tingkat kesulitan..."
         }
     },
     {
@@ -11467,6 +12328,13 @@
         }
     },
     {
+        "client_id": 167976924285250,
+        "data": {
+            "clientId": "167976924285250",
+            "text": "Tetapkan"
+        }
+    },
+    {
         "client_id": 168084720924142,
         "data": {
             "clientId": "168084720924142",
@@ -11481,6 +12349,13 @@
         }
     },
     {
+        "client_id": 168883705256767,
+        "data": {
+            "clientId": "168883705256767",
+            "text": "Dari Notasi"
+        }
+    },
+    {
         "client_id": 169233398374950,
         "data": {
             "clientId": "169233398374950",
@@ -11492,6 +12367,13 @@
         "data": {
             "clientId": "169343943653646",
             "text": "Menghitung"
+        }
+    },
+    {
+        "client_id": 169452895717730,
+        "data": {
+            "clientId": "169452895717730",
+            "text": "Pencapaian Technical di bawah {0}%, permainan diulang otomatis."
         }
     },
     {
@@ -11544,6 +12426,13 @@
         }
     },
     {
+        "client_id": 171043070946399,
+        "data": {
+            "clientId": "171043070946399",
+            "text": "Tidak bisa mengatur semua tingkat lebar ke 0"
+        }
+    },
+    {
         "client_id": 171092172460353,
         "data": {
             "clientId": "171092172460353",
@@ -11586,6 +12475,20 @@
         }
     },
     {
+        "client_id": 171729332525033,
+        "data": {
+            "clientId": "171729332525033",
+            "text": "Minim Miss"
+        }
+    },
+    {
+        "client_id": 171740207433172,
+        "data": {
+            "clientId": "171740207433172",
+            "text": "Bad"
+        }
+    },
+    {
         "client_id": 171798413815662,
         "data": {
             "clientId": "171798413815662",
@@ -11614,10 +12517,24 @@
         }
     },
     {
+        "client_id": 172590966456879,
+        "data": {
+            "clientId": "172590966456879",
+            "text": "Menunggu pilihan Host"
+        }
+    },
+    {
         "client_id": 172762172623826,
         "data": {
             "clientId": "172762172623826",
             "text": "Harus menghapus pertemanan"
+        }
+    },
+    {
+        "client_id": 172817857466782,
+        "data": {
+            "clientId": "172817857466782",
+            "text": "Live Battle adu ketepatan akurasi"
         }
     },
     {
@@ -11653,6 +12570,13 @@
         "data": {
             "clientId": "173367440734200",
             "text": "Efek Skill pada Teks Penilaian"
+        }
+    },
+    {
+        "client_id": 173680704861023,
+        "data": {
+            "clientId": "173680704861023",
+            "text": "Gabung ke Room"
         }
     },
     {
@@ -11768,6 +12692,13 @@
         }
     },
     {
+        "client_id": 175867995393120,
+        "data": {
+            "clientId": "175867995393120",
+            "text": "Tingkat kesulitan dipilih!"
+        }
+    },
+    {
         "client_id": 176058017407564,
         "data": {
             "clientId": "176058017407564",
@@ -11863,6 +12794,13 @@
         "data": {
             "clientId": "177640489442371",
             "text": "Board Terbuka"
+        }
+    },
+    {
+        "client_id": 177745937576792,
+        "data": {
+            "clientId": "177745937576792",
+            "text": "5s"
         }
     },
     {
@@ -11971,6 +12909,13 @@
         }
     },
     {
+        "client_id": 179811178809358,
+        "data": {
+            "clientId": "179811178809358",
+            "text": "Notasi tidak bisa dipublikasikan karena ada bagian di mana jumlah simbol {0} dalam satu birama melebihi batas"
+        }
+    },
+    {
         "client_id": 179877316245102,
         "data": {
             "clientId": "179877316245102",
@@ -12020,6 +12965,13 @@
         }
     },
     {
+        "client_id": 180632908286929,
+        "data": {
+            "clientId": "180632908286929",
+            "text": "Urutan Pencapaian Technical"
+        }
+    },
+    {
         "client_id": 180999255698412,
         "data": {
             "clientId": "180999255698412",
@@ -12062,6 +13014,13 @@
         }
     },
     {
+        "client_id": 182361469853591,
+        "data": {
+            "clientId": "182361469853591",
+            "text": "Terbuka setelah menyelesaikan STAGE{0}"
+        }
+    },
+    {
         "client_id": 182419864608014,
         "data": {
             "clientId": "182419864608014",
@@ -12073,6 +13032,13 @@
         "data": {
             "clientId": "182486866375855",
             "text": "Menghapus"
+        }
+    },
+    {
+        "client_id": 182489590338951,
+        "data": {
+            "clientId": "182489590338951",
+            "text": "Gradasi"
         }
     },
     {
@@ -12090,6 +13056,13 @@
         }
     },
     {
+        "client_id": 182885110092606,
+        "data": {
+            "clientId": "182885110092606",
+            "text": "Opsi tidak bisa dipilih karena beberapa pemain tidak bisa bermain"
+        }
+    },
+    {
         "client_id": 182931501278914,
         "data": {
             "clientId": "182931501278914",
@@ -12104,6 +13077,13 @@
         }
     },
     {
+        "client_id": 183413041025323,
+        "data": {
+            "clientId": "183413041025323",
+            "text": "Pembagian 24 jalur"
+        }
+    },
+    {
         "client_id": 183485597003467,
         "data": {
             "clientId": "183485597003467",
@@ -12115,6 +13095,13 @@
         "data": {
             "clientId": "183556683804959",
             "text": "Gunakan di Semua Lagu"
+        }
+    },
+    {
+        "client_id": 183659511418493,
+        "data": {
+            "clientId": "183659511418493",
+            "text": "Normal"
         }
     },
     {
@@ -12171,6 +13158,20 @@
         "data": {
             "clientId": "184694016466944",
             "text": "Hadiah Yang Didapat"
+        }
+    },
+    {
+        "client_id": 184770510617139,
+        "data": {
+            "clientId": "184770510617139",
+            "text": "Pengaturan tidak bisa diganti ketika pengaturan tampilan PERFECT+ dinonaktifkan"
+        }
+    },
+    {
+        "client_id": 184797192630535,
+        "data": {
+            "clientId": "184797192630535",
+            "text": "Semua"
         }
     },
     {
@@ -12279,6 +13280,13 @@
         }
     },
     {
+        "client_id": 186632413782162,
+        "data": {
+            "clientId": "186632413782162",
+            "text": "Miss"
+        }
+    },
+    {
         "client_id": 187158716862246,
         "data": {
             "clientId": "187158716862246",
@@ -12342,6 +13350,13 @@
         }
     },
     {
+        "client_id": 188005818231793,
+        "data": {
+            "clientId": "188005818231793",
+            "text": "Not Panjang"
+        }
+    },
+    {
         "client_id": 188187922747895,
         "data": {
             "clientId": "188187922747895",
@@ -12356,6 +13371,13 @@
         }
     },
     {
+        "client_id": 188207535918899,
+        "data": {
+            "clientId": "188207535918899",
+            "text": "Tampilkan warna layer not"
+        }
+    },
+    {
         "client_id": 188295457727941,
         "data": {
             "clientId": "188295457727941",
@@ -12363,10 +13385,24 @@
         }
     },
     {
+        "client_id": 189198490737687,
+        "data": {
+            "clientId": "189198490737687",
+            "text": "TECHNICAL"
+        }
+    },
+    {
         "client_id": 189256483594240,
         "data": {
             "clientId": "189256483594240",
             "text": "Yang Dibutuhkan"
+        }
+    },
+    {
+        "client_id": 189298361152494,
+        "data": {
+            "clientId": "189298361152494",
+            "text": "Layer pertama"
         }
     },
     {
@@ -12395,6 +13431,13 @@
         "data": {
             "clientId": "190246224734835",
             "text": "Live"
+        }
+    },
+    {
+        "client_id": 190400175417036,
+        "data": {
+            "clientId": "190400175417036",
+            "text": "Belum Dimiliki"
         }
     },
     {
@@ -12510,6 +13553,20 @@
         }
     },
     {
+        "client_id": 193000440397698,
+        "data": {
+            "clientId": "193000440397698",
+            "text": "Pembatasan Penggunaan Kata Sandi Tertaut"
+        }
+    },
+    {
+        "client_id": 193296096470029,
+        "data": {
+            "clientId": "193296096470029",
+            "text": "Tingkat kesulitan hanya dapat ditentukan oleh Host."
+        }
+    },
+    {
         "client_id": 193613022522218,
         "data": {
             "clientId": "193613022522218",
@@ -12597,6 +13654,13 @@
         "data": {
             "clientId": "196122326344394",
             "text": "※ Silakan cek di sini untuk detail waktu dan metode pembayaran, waktu penyediaan layanan, periode pendaftaran, pembatalan, dan pengembalian dana."
+        }
+    },
+    {
+        "client_id": 196379363053040,
+        "data": {
+            "clientId": "196379363053040",
+            "text": "-"
         }
     },
     {
@@ -12845,6 +13909,13 @@
         }
     },
     {
+        "client_id": 201431955380773,
+        "data": {
+            "clientId": "201431955380773",
+            "text": "Skor"
+        }
+    },
+    {
         "client_id": 201583456983557,
         "data": {
             "clientId": "201583456983557",
@@ -12947,6 +14018,13 @@
         "data": {
             "clientId": "204208287742737",
             "text": "Apakah Anda ingin memuat preset ini?"
+        }
+    },
+    {
+        "client_id": 204339618055152,
+        "data": {
+            "clientId": "204339618055152",
+            "text": "Variety Battle"
         }
     },
     {
@@ -13304,6 +14382,13 @@
         }
     },
     {
+        "client_id": 208424142350625,
+        "data": {
+            "clientId": "208424142350625",
+            "text": "Atur interval loop ke 1 detik atau lebih"
+        }
+    },
+    {
         "client_id": 208775052353536,
         "data": {
             "clientId": "208775052353536",
@@ -13318,10 +14403,24 @@
         }
     },
     {
+        "client_id": 208980574931399,
+        "data": {
+            "clientId": "208980574931399",
+            "text": "Sembunyikan Peringkat"
+        }
+    },
+    {
         "client_id": 209058176262144,
         "data": {
             "clientId": "209058176262144",
             "text": "Ganti"
+        }
+    },
+    {
+        "client_id": 209085482961381,
+        "data": {
+            "clientId": "209085482961381",
+            "text": "EXTRA\\nLv."
         }
     },
     {
@@ -13378,6 +14477,13 @@
         "data": {
             "clientId": "209927995320994",
             "text": "Makasih"
+        }
+    },
+    {
+        "client_id": 210082414939568,
+        "data": {
+            "clientId": "210082414939568",
+            "text": "Karena penilaian GOOD ke bawah telah diberikan, coba lagi secara otomatis dimulai."
         }
     },
     {
@@ -13479,6 +14585,13 @@
         }
     },
     {
+        "client_id": 211300907367849,
+        "data": {
+            "clientId": "211300907367849",
+            "text": "Pengaturan ini tidak akan berlaku untuk pemain lain"
+        }
+    },
+    {
         "client_id": 211372609144403,
         "data": {
             "clientId": "211372609144403",
@@ -13528,6 +14641,20 @@
         }
     },
     {
+        "client_id": 212502497623783,
+        "data": {
+            "clientId": "212502497623783",
+            "text": "Perfect+"
+        }
+    },
+    {
+        "client_id": 212571802931969,
+        "data": {
+            "clientId": "212571802931969",
+            "text": "Buat"
+        }
+    },
+    {
         "client_id": 212786293275969,
         "data": {
             "clientId": "212786293275969",
@@ -13574,6 +14701,13 @@
         "data": {
             "clientId": "214354357688988",
             "text": "/{0}"
+        }
+    },
+    {
+        "client_id": 214412909156207,
+        "data": {
+            "clientId": "214412909156207",
+            "text": "Tampilkan"
         }
     },
     {
@@ -13710,6 +14844,13 @@
         }
     },
     {
+        "client_id": 216234295368289,
+        "data": {
+            "clientId": "216234295368289",
+            "text": "Ketika kecepatan diubah, hanya suara metronom yang akan dimainkan"
+        }
+    },
+    {
         "client_id": 216580799841818,
         "data": {
             "clientId": "216580799841818",
@@ -13721,6 +14862,13 @@
         "data": {
             "clientId": "216591171102612",
             "text": "Memilih..."
+        }
+    },
+    {
+        "client_id": 216669362796530,
+        "data": {
+            "clientId": "216669362796530",
+            "text": "Tidak dapat digunakan di versi Steam"
         }
     },
     {
@@ -13805,6 +14953,13 @@
         "data": {
             "clientId": "218149562304581",
             "text": "Umpannya diambil ikan..."
+        }
+    },
+    {
+        "client_id": 218298742765892,
+        "data": {
+            "clientId": "218298742765892",
+            "text": "Pemain yang mendapatkan Battle Score terbanyak menang!\nSemakin tinggi tingkat kesulitan, maka semakin banyak Battle Score yang bisa diperoleh."
         }
     },
     {
@@ -13924,6 +15079,13 @@
         "data": {
             "clientId": "220419032519485",
             "text": "OK"
+        }
+    },
+    {
+        "client_id": 220464175190651,
+        "data": {
+            "clientId": "220464175190651",
+            "text": "Pengaturan Room telah diubah"
         }
     },
     {
@@ -14074,6 +15236,13 @@
         }
     },
     {
+        "client_id": 224292929792870,
+        "data": {
+            "clientId": "224292929792870",
+            "text": "Random"
+        }
+    },
+    {
         "client_id": 224294029221888,
         "data": {
             "clientId": "224294029221888",
@@ -14085,6 +15254,13 @@
         "data": {
             "clientId": "224373229138554",
             "text": "Apakah akan melanjutkan bermain?"
+        }
+    },
+    {
+        "client_id": 224656816611129,
+        "data": {
+            "clientId": "224656816611129",
+            "text": "PERFECT atau kurang"
         }
     },
     {
@@ -14123,6 +15299,13 @@
         }
     },
     {
+        "client_id": 225731289836831,
+        "data": {
+            "clientId": "225731289836831",
+            "text": "Buat Room"
+        }
+    },
+    {
         "client_id": 225811701359040,
         "data": {
             "clientId": "225811701359040",
@@ -14155,6 +15338,13 @@
         "data": {
             "clientId": "225949463045826",
             "text": "Jika pembelian terganggu karena kesalahan,\\nKamu bisa menyelesaikan prosesnya di sini."
+        }
+    },
+    {
+        "client_id": 226072947588396,
+        "data": {
+            "clientId": "226072947588396",
+            "text": "TECHNICAL SCORE"
         }
     },
     {
@@ -14375,6 +15565,20 @@
         }
     },
     {
+        "client_id": 229741583691871,
+        "data": {
+            "clientId": "229741583691871",
+            "text": "Layer yang dipilih disembunyikan, Not tidak dapat diletakkan"
+        }
+    },
+    {
+        "client_id": 229756730642859,
+        "data": {
+            "clientId": "229756730642859",
+            "text": "Hanya Saat Perubahan"
+        }
+    },
+    {
         "client_id": 229866390281079,
         "data": {
             "clientId": "229866390281079",
@@ -14403,6 +15607,13 @@
         }
     },
     {
+        "client_id": 230406707353304,
+        "data": {
+            "clientId": "230406707353304",
+            "text": "EXTRA Lv."
+        }
+    },
+    {
         "client_id": 230530940598891,
         "data": {
             "clientId": "230530940598891",
@@ -14414,6 +15625,13 @@
         "data": {
             "clientId": "230540083217421",
             "text": "Pengaturan Kualitas Live"
+        }
+    },
+    {
+        "client_id": 230620401035507,
+        "data": {
+            "clientId": "230620401035507",
+            "text": "Tengah"
         }
     },
     {
@@ -14550,10 +15768,24 @@
         }
     },
     {
+        "client_id": 233532888894483,
+        "data": {
+            "clientId": "233532888894483",
+            "text": "Pemilihan Tingkat Kesulitan"
+        }
+    },
+    {
         "client_id": 234003510176948,
         "data": {
             "clientId": "234003510176948",
             "text": "u"
+        }
+    },
+    {
+        "client_id": 234044484897967,
+        "data": {
+            "clientId": "234044484897967",
+            "text": "Tampilkan Tingkat Pencapaian Technical"
         }
     },
     {
@@ -14655,10 +15887,24 @@
         }
     },
     {
+        "client_id": 235859162635270,
+        "data": {
+            "clientId": "235859162635270",
+            "text": "Pengaturan Jeda"
+        }
+    },
+    {
         "client_id": 235905896600571,
         "data": {
             "clientId": "235905896600571",
             "text": "Gambar telah disimpan"
+        }
+    },
+    {
+        "client_id": 235974319132185,
+        "data": {
+            "clientId": "235974319132185",
+            "text": "Opsi Not"
         }
     },
     {
@@ -14711,6 +15957,13 @@
         }
     },
     {
+        "client_id": 236659264254044,
+        "data": {
+            "clientId": "236659264254044",
+            "text": "Perfect"
+        }
+    },
+    {
         "client_id": 236929697570053,
         "data": {
             "clientId": "236929697570053",
@@ -14760,6 +16013,13 @@
         }
     },
     {
+        "client_id": 238445384466984,
+        "data": {
+            "clientId": "238445384466984",
+            "text": "Tampilan Layer"
+        }
+    },
+    {
         "client_id": 238514410711641,
         "data": {
             "clientId": "238514410711641",
@@ -14774,10 +16034,24 @@
         }
     },
     {
+        "client_id": 239591748734805,
+        "data": {
+            "clientId": "239591748734805",
+            "text": "Jumlah nilai {0} dalam satu birama melebihi batas"
+        }
+    },
+    {
         "client_id": 239605525871475,
         "data": {
             "clientId": "239605525871475",
             "text": "th"
+        }
+    },
+    {
+        "client_id": 239671645462307,
+        "data": {
+            "clientId": "239671645462307",
+            "text": "Konvergen Kanan"
         }
     },
     {
@@ -14900,6 +16174,13 @@
         }
     },
     {
+        "client_id": 242487437118915,
+        "data": {
+            "clientId": "242487437118915",
+            "text": "Pengaturan"
+        }
+    },
+    {
         "client_id": 242594053610408,
         "data": {
             "clientId": "242594053610408",
@@ -14939,6 +16220,13 @@
         "data": {
             "clientId": "243254070276837",
             "text": "Buang perubahan saat ini dan keluar dari opsi.\\nLanjutkan?"
+        }
+    },
+    {
+        "client_id": 243506432173149,
+        "data": {
+            "clientId": "243506432173149",
+            "text": "Semua"
         }
     },
     {
@@ -14995,6 +16283,13 @@
         "data": {
             "clientId": "244483943030784",
             "text": "Simpan Notasi yang sedang dibuat dan keluar?"
+        }
+    },
+    {
+        "client_id": 244685077847255,
+        "data": {
+            "clientId": "244685077847255",
+            "text": "Karena LIFE telah mencapai 0, coba lagi secara otomatis dimulai."
         }
     },
     {
@@ -15082,6 +16377,20 @@
         }
     },
     {
+        "client_id": 246685077847256,
+        "data": {
+            "clientId": "246685077847256",
+            "text": "Coba Lagi Otomatis ON"
+        }
+    },
+    {
+        "client_id": 246685077847257,
+        "data": {
+            "clientId": "246685077847257",
+            "text": "Dalam Mode AUTO"
+        }
+    },
+    {
         "client_id": 246712804519391,
         "data": {
             "clientId": "246712804519391",
@@ -15142,6 +16451,13 @@
         "data": {
             "clientId": "247178928037429",
             "text": "Posisi Tampilan FAST/SLOW"
+        }
+    },
+    {
+        "client_id": 247391782904767,
+        "data": {
+            "clientId": "247391782904767",
+            "text": "Pemilihan Tingkat Kesulitan"
         }
     },
     {
@@ -15226,6 +16542,13 @@
         "data": {
             "clientId": "248908092650803",
             "text": "Lv Lagu"
+        }
+    },
+    {
+        "client_id": 249014520473563,
+        "data": {
+            "clientId": "249014520473563",
+            "text": "Tombol Jeda"
         }
     },
     {
@@ -15453,6 +16776,13 @@
         }
     },
     {
+        "client_id": 251537961111863,
+        "data": {
+            "clientId": "251537961111863",
+            "text": "Konvergen Kiri"
+        }
+    },
+    {
         "client_id": 251563191747909,
         "data": {
             "clientId": "251563191747909",
@@ -15506,6 +16836,20 @@
         "data": {
             "clientId": "252154870786592",
             "text": "Pengunduhan selesai"
+        }
+    },
+    {
+        "client_id": 252249945407036,
+        "data": {
+            "clientId": "252249945407036",
+            "text": "Lagu/Taman"
+        }
+    },
+    {
+        "client_id": 252260684155734,
+        "data": {
+            "clientId": "252260684155734",
+            "text": "Latihan"
         }
     },
     {
@@ -15899,6 +17243,27 @@
         }
     },
     {
+        "client_id": 258761584020244,
+        "data": {
+            "clientId": "258761584020244",
+            "text": "Sudah OK!"
+        }
+    },
+    {
+        "client_id": 258761584020245,
+        "data": {
+            "clientId": "258761584020245",
+            "text": "Dipilih"
+        }
+    },
+    {
+        "client_id": 259176057402922,
+        "data": {
+            "clientId": "259176057402922",
+            "text": "Ingin melanjutkan ke Mode Latihan?"
+        }
+    },
+    {
         "client_id": 259574058558188,
         "data": {
             "clientId": "259574058558188",
@@ -16055,7 +17420,7 @@
         "client_id": 262333984965941,
         "data": {
             "clientId": "262333984965941",
-            "text": "*Informasi di atas bisa berubah sewaktu-waktu. Nilai yang ditampilkan mempresentasikan level/tahap Mekar maksimal."
+            "text": "*Informasi di atas bisa berubah sewaktu-waktu.\\nNilai yang ditampilkan mempresentasikan level/tahap Mekar maksimal."
         }
     },
     {
@@ -16101,6 +17466,13 @@
         }
     },
     {
+        "client_id": 263253132358896,
+        "data": {
+            "clientId": "263253132358896",
+            "text": "Sembunyikan Informasi Pemain"
+        }
+    },
+    {
         "client_id": 263289128963483,
         "data": {
             "clientId": "263289128963483",
@@ -16140,6 +17512,13 @@
         "data": {
             "clientId": "264079956936260",
             "text": "Lainnya"
+        }
+    },
+    {
+        "client_id": 264207336628335,
+        "data": {
+            "clientId": "264207336628335",
+            "text": "Ketuk"
         }
     },
     {
@@ -16217,6 +17596,13 @@
         "data": {
             "clientId": "265782540401848",
             "text": "{0}x{1}"
+        }
+    },
+    {
+        "client_id": 265794542151935,
+        "data": {
+            "clientId": "265794542151935",
+            "text": "Pengaturan Tampilan"
         }
     },
     {
@@ -16311,6 +17697,13 @@
         }
     },
     {
+        "client_id": 267375285321236,
+        "data": {
+            "clientId": "267375285321236",
+            "text": "Live Battle yang bisa dinikmati tanpa terpengaruh susunan tim"
+        }
+    },
+    {
         "client_id": 267571060367360,
         "data": {
             "clientId": "267571060367360",
@@ -16357,6 +17750,20 @@
         "data": {
             "clientId": "268226673330900",
             "text": "Semua anggota Tim Jahil tertangkap!"
+        }
+    },
+    {
+        "client_id": 268589932863603,
+        "data": {
+            "clientId": "268589932863603",
+            "text": "Notasi tidak bisa disimpan karena ada bagian di mana jumlah simbol {0} dalam satu birama melebihi batas"
+        }
+    },
+    {
+        "client_id": 268650837950239,
+        "data": {
+            "clientId": "268650837950239",
+            "text": "Resmi"
         }
     },
     {
@@ -16458,6 +17865,20 @@
         }
     },
     {
+        "client_id": 270303707592066,
+        "data": {
+            "clientId": "270303707592066",
+            "text": "Live Battle di mana pemain berkompetisi untuk mendapatkan PERFECT+."
+        }
+    },
+    {
+        "client_id": 270308658449484,
+        "data": {
+            "clientId": "270308658449484",
+            "text": "Good"
+        }
+    },
+    {
         "client_id": 270691929960861,
         "data": {
             "clientId": "270691929960861",
@@ -16469,6 +17890,13 @@
         "data": {
             "clientId": "270696856641536",
             "text": "Detail"
+        }
+    },
+    {
+        "client_id": 270756554632886,
+        "data": {
+            "clientId": "270756554632886",
+            "text": "Pengaturan Tampilan PERFECT+"
         }
     },
     {
@@ -16549,6 +17977,13 @@
         }
     },
     {
+        "client_id": 272036891133336,
+        "data": {
+            "clientId": "272036891133336",
+            "text": "Technical Score"
+        }
+    },
+    {
         "client_id": 272113877891116,
         "data": {
             "clientId": "272113877891116",
@@ -16595,6 +18030,13 @@
         "data": {
             "clientId": "273356968496714",
             "text": "Tampilan Penilaian"
+        }
+    },
+    {
+        "client_id": 273402580942587,
+        "data": {
+            "clientId": "273402580942587",
+            "text": "Pengaturan Variety Room"
         }
     },
     {
@@ -16716,6 +18158,13 @@
         }
     },
     {
+        "client_id": 275425201188752,
+        "data": {
+            "clientId": "275425201188752",
+            "text": "Kontak Layanan"
+        }
+    },
+    {
         "client_id": 276061788727443,
         "data": {
             "clientId": "276061788727443",
@@ -16727,6 +18176,13 @@
         "data": {
             "clientId": "276154225334564",
             "text": "Keluar dari\\npermainan"
+        }
+    },
+    {
+        "client_id": 276174163863484,
+        "data": {
+            "clientId": "276174163863484",
+            "text": "Host"
         }
     },
     {
@@ -16793,6 +18249,13 @@
         }
     },
     {
+        "client_id": 276948658413809,
+        "data": {
+            "clientId": "276948658413809",
+            "text": "Tiga warna"
+        }
+    },
+    {
         "client_id": 277256852272826,
         "data": {
             "clientId": "277256852272826",
@@ -16814,6 +18277,13 @@
         }
     },
     {
+        "client_id": 277686423646796,
+        "data": {
+            "clientId": "277686423646796",
+            "text": "Partitur musik telah dipilih!"
+        }
+    },
+    {
         "client_id": 277763991298048,
         "data": {
             "clientId": "277763991298048",
@@ -16825,6 +18295,27 @@
         "data": {
             "clientId": "277810522906624",
             "text": "Ayo jalan-jalan di Dream Park!"
+        }
+    },
+    {
+        "client_id": 277904781760419,
+        "data": {
+            "clientId": "277904781760419",
+            "text": "Tampilan Peringkat selama Live"
+        }
+    },
+    {
+        "client_id": 278190129053622,
+        "data": {
+            "clientId": "278190129053622",
+            "text": "Tidak bisa mengatur tingkat lebar ke 0 secara terus menerus"
+        }
+    },
+    {
+        "client_id": 278393927045662,
+        "data": {
+            "clientId": "278393927045662",
+            "text": "Tukar Member dengan {0}?"
         }
     },
     {
@@ -16926,6 +18417,13 @@
         }
     },
     {
+        "client_id": 280172384276769,
+        "data": {
+            "clientId": "280172384276769",
+            "text": "Buat Partitur"
+        }
+    },
+    {
         "client_id": 280248724805006,
         "data": {
             "clientId": "280248724805006",
@@ -16951,6 +18449,13 @@
         "data": {
             "clientId": "280590325374976",
             "text": "Batalkan"
+        }
+    },
+    {
+        "client_id": 281307799042274,
+        "data": {
+            "clientId": "281307799042274",
+            "text": "Dimiliki"
         }
     },
     {
@@ -16986,6 +18491,125 @@
         "data": {
             "clientId": "283397191360512",
             "text": "Set"
+        }
+    },
+    {
+        "client_id": 286610000000001,
+        "data": {
+            "clientId": "286610000000001",
+            "text": "Performa Member {0} \"{1}\""
+        }
+    },
+    {
+        "client_id": 286610000000003,
+        "data": {
+            "clientId": "286610000000003",
+            "text": "Waktu Selesai"
+        }
+    },
+    {
+        "client_id": 286610000000004,
+        "data": {
+            "clientId": "286610000000004",
+            "text": "LIFE"
+        }
+    },
+    {
+        "client_id": 286610000100001,
+        "data": {
+            "clientId": "286610000100001",
+            "text": "Daftar Pemain"
+        }
+    },
+    {
+        "client_id": 286610000100002,
+        "data": {
+            "clientId": "286610000100002",
+            "text": "Tampilan Peringkat"
+        }
+    },
+    {
+        "client_id": 286610000100003,
+        "data": {
+            "clientId": "286610000100003",
+            "text": "Header"
+        }
+    },
+    {
+        "client_id": 286610000100004,
+        "data": {
+            "clientId": "286610000100004",
+            "text": "Jalur"
+        }
+    },
+    {
+        "client_id": 286610000100005,
+        "data": {
+            "clientId": "286610000100005",
+            "text": "Tampilkan Skor (Jalur)"
+        }
+    },
+    {
+        "client_id": 286610000100006,
+        "data": {
+            "clientId": "286610000100006",
+            "text": "Skor"
+        }
+    },
+    {
+        "client_id": 286610000100007,
+        "data": {
+            "clientId": "286610000100007",
+            "text": "Technical"
+        }
+    },
+    {
+        "client_id": 286610000100008,
+        "data": {
+            "clientId": "286610000100008",
+            "text": "Casual Technical"
+        }
+    },
+    {
+        "client_id": 286610000100009,
+        "data": {
+            "clientId": "286610000100009",
+            "text": "Minim Miss"
+        }
+    },
+    {
+        "client_id": 286610000100010,
+        "data": {
+            "clientId": "286610000100010",
+            "text": "Survival"
+        }
+    },
+    {
+        "client_id": 286610000100011,
+        "data": {
+            "clientId": "286610000100011",
+            "text": "Selisih Skor dengan pemain lain"
+        }
+    },
+    {
+        "client_id": 286610000100012,
+        "data": {
+            "clientId": "286610000100012",
+            "text": "Di Atas Penilaian"
+        }
+    },
+    {
+        "client_id": 286610000100013,
+        "data": {
+            "clientId": "286610000100013",
+            "text": "Kanan atas"
+        }
+    },
+    {
+        "client_id": 286610000100014,
+        "data": {
+            "clientId": "286610000100014",
+            "text": "OFF"
         }
     },
     {
@@ -23279,6 +24903,13 @@
         }
     },
     {
+        "client_id": 881642910900001,
+        "data": {
+            "clientId": "881642910900001",
+            "text": "Nama Room"
+        }
+    },
+    {
         "client_id": 882821452324864,
         "data": {
             "clientId": "882821452324864",
@@ -24585,6 +26216,20 @@
         "data": {
             "clientId": "998708527194112",
             "text": "Putar Ulang"
+        }
+    },
+    {
+        "client_id": 1073028890669282,
+        "data": {
+            "clientId": "1073028890669282",
+            "text": "Pemain lain sedang memilih..."
+        }
+    },
+    {
+        "client_id": 3830214449930292,
+        "data": {
+            "clientId": "3830214449930292",
+            "text": "Lebar Not Dekorasi"
         }
     },
     {
